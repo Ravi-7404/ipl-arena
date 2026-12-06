@@ -1,0 +1,298 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b1020"><title>IPL Arena | Mega Auction</title><style>/*! tailwindcss v4.1.10 | MIT License | https://tailwindcss.com */
+@layer properties;
+:root, :host {
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
+    monospace;
+  --spacing: 0.25rem;
+  --text-xs: 0.75rem;
+  --text-xs--line-height: calc(1 / 0.75);
+  --font-weight-bold: 700;
+  --tracking-widest: 0.1em;
+  --radius-xl: 0.75rem;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+.relative {
+  position: relative;
+}
+.isolate {
+  isolation: isolate;
+}
+.mt-3 {
+  margin-top: calc(var(--spacing) * 3);
+}
+.mb-3 {
+  margin-bottom: calc(var(--spacing) * 3);
+}
+.flex {
+  display: flex;
+}
+.w-full {
+  width: 100%;
+}
+.max-w-full {
+  max-width: 100%;
+}
+.min-w-0 {
+  min-width: calc(var(--spacing) * 0);
+}
+.touch-manipulation {
+  touch-action: manipulation;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.items-center {
+  align-items: center;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.gap-3 {
+  gap: calc(var(--spacing) * 3);
+}
+.overflow-x-auto {
+  overflow-x: auto;
+}
+.rounded-xl {
+  border-radius: var(--radius-xl);
+}
+.px-3 {
+  padding-inline: calc(var(--spacing) * 3);
+}
+.py-2 {
+  padding-block: calc(var(--spacing) * 2);
+}
+.text-center {
+  text-align: center;
+}
+.font-mono {
+  font-family: var(--font-mono);
+}
+.text-xs {
+  font-size: var(--text-xs);
+  line-height: var(--tw-leading, var(--text-xs--line-height));
+}
+.font-bold {
+  --tw-font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bold);
+}
+.tracking-widest {
+  --tw-tracking: var(--tracking-widest);
+  letter-spacing: var(--tracking-widest);
+}
+.uppercase {
+  text-transform: uppercase;
+}
+.tabular-nums {
+  --tw-numeric-spacing: tabular-nums;
+  font-variant-numeric: var(--tw-ordinal,) var(--tw-slashed-zero,) var(--tw-numeric-figure,) var(--tw-numeric-spacing,) var(--tw-numeric-fraction,);
+}
+.shadow-lg {
+  --tw-shadow: 0 10px 15px -3px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 4px 6px -4px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+.select-none {
+  -webkit-user-select: none;
+  user-select: none;
+}
+.focus-visible\:outline-2 {
+  &:focus-visible {
+    outline-style: var(--tw-outline-style);
+    outline-width: 2px;
+  }
+}
+.sm\:flex-row {
+  @media (width >= 40rem) {
+    flex-direction: row;
+  }
+}
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-tracking {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ordinal {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-slashed-zero {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-numeric-figure {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-numeric-spacing {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-numeric-fraction {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-inset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-ring-inset {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-offset-width {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --tw-ring-offset-color {
+  syntax: "*";
+  inherits: false;
+  initial-value: #fff;
+}
+@property --tw-ring-offset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-outline-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-font-weight: initial;
+      --tw-tracking: initial;
+      --tw-ordinal: initial;
+      --tw-slashed-zero: initial;
+      --tw-numeric-figure: initial;
+      --tw-numeric-spacing: initial;
+      --tw-numeric-fraction: initial;
+      --tw-shadow: 0 0 #0000;
+      --tw-shadow-color: initial;
+      --tw-shadow-alpha: 100%;
+      --tw-inset-shadow: 0 0 #0000;
+      --tw-inset-shadow-color: initial;
+      --tw-inset-shadow-alpha: 100%;
+      --tw-ring-color: initial;
+      --tw-ring-shadow: 0 0 #0000;
+      --tw-inset-ring-color: initial;
+      --tw-inset-ring-shadow: 0 0 #0000;
+      --tw-ring-inset: initial;
+      --tw-ring-offset-width: 0px;
+      --tw-ring-offset-color: #fff;
+      --tw-ring-offset-shadow: 0 0 #0000;
+      --tw-outline-style: solid;
+    }
+  }
+}
+
+:root{color-scheme:dark;--bg:#0b1020;--panel:#131b2d;--panel2:#19243b;--line:#29354c;--muted:#9daac2;--text:#f1f5ff;--accent:#b6f54c;--gold:#ffd66b}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% 0,#18294d 0,transparent 48%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,sans-serif;min-height:100vh}header{display:flex;align-items:center;justify-content:space-between;padding:18px max(20px,calc((100vw - 1320px)/2));border-bottom:1px solid var(--line);background:#0b1020e8;position:sticky;top:0;z-index:10}.brand{display:flex;align-items:center;gap:12px;letter-spacing:1.2px}.brand small{display:block;font-size:10px;color:var(--muted);letter-spacing:1.6px}.mark{font-size:25px;font-weight:1000;color:#10191e;background:var(--accent);width:40px;height:40px;display:grid;place-items:center;border-radius:12px;transform:skew(-5deg)}main{max-width:1360px;padding:24px 20px 80px;margin:auto}.panel{background:linear-gradient(145deg,#182137,#111a2b);border:1px solid var(--line);border-radius:18px;padding:20px;min-width:0}.hero{padding:32px;background:linear-gradient(110deg,#182b46,#151d2c 75%)}h1,h2,h3,p{margin:0 0 12px}h1{font-size:clamp(28px,5vw,48px);line-height:1.08;letter-spacing:-1.7px}h2{font-size:20px}h3{font-size:15px}small,.muted{color:var(--muted)}.eyebrow{font-size:11px;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase}.grid{display:grid;gap:14px}.two{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.teams{grid-template-columns:repeat(5,minmax(0,1fr))}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}.stack{display:grid;gap:14px}.pill,.tag{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:999px;padding:5px 10px;font-size:12px;color:var(--muted);white-space:nowrap}.tag{border-radius:7px;background:#202b3f}.positive{color:var(--accent)}button,input,select{font:inherit}button{border:1px solid var(--line);border-radius:10px;padding:10px 15px;background:#23304a;color:var(--text);cursor:pointer;font-weight:700;transition:background .15s}button:hover:not(:disabled){background:#304362}button:disabled{opacity:.42;cursor:not-allowed}.primary{background:var(--accent);color:#101c18;border-color:transparent}.primary:hover:not(:disabled){background:#d4ff8b}.ghost{background:transparent}.danger{color:#ff9f99}input,select{background:#0e1628;border:1px solid #34435c;color:var(--text);padding:11px;border-radius:9px;min-width:0;width:100%}input[type=checkbox]{width:auto;accent-color:var(--accent)}label{display:grid;gap:5px;color:var(--muted);font-size:13px}.team{border:1px solid var(--line);border-top:3px solid var(--team);border-radius:12px;background:#101a2c;padding:12px;min-width:0}.team.me{outline:1px solid var(--accent)}.team b{color:var(--team);font-size:20px}.team small{font-size:11px}.team .money{font-size:19px;font-weight:800}.progress{height:5px;background:#2a364e;border-radius:10px;overflow:hidden;margin:8px 0}.progress span{display:block;height:100%;background:var(--team,var(--accent));border-radius:10px}.topline{margin-bottom:16px}.layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(260px,1fr);gap:16px}.player{display:grid;grid-template-columns:90px 1fr;gap:17px;align-items:center}.rating{height:92px;display:grid;place-content:center;text-align:center;border-radius:15px;background:linear-gradient(145deg,#d4f47c,#78942c);color:#14230b;font-size:36px;font-weight:900;line-height:1.05}.rating small{font-size:12px;color:#263710;font-weight:800}.bidbox{background:#0b1324;border:1px solid #2e3d59;border-radius:14px;padding:18px;margin:18px 0}.amount{font-size:clamp(31px,5vw,53px);line-height:1.1;font-weight:850;letter-spacing:-1px}.timer{font-variant-numeric:tabular-nums;font-size:36px;font-weight:900;color:var(--gold)}.bigbid{width:100%;font-size:20px;min-height:56px;touch-action:manipulation}.scroll{overflow:auto;max-height:400px}.log{list-style:none;padding:0;margin:0}.log li{padding:9px 0;border-bottom:1px solid #27334a;font-size:13px}.log .sold,.log .completion{color:var(--accent)}.log .unsold{color:#f0b9a4}.tabs{display:flex;gap:8px;overflow:auto;margin:16px 0}.tabs button{white-space:nowrap}.tabs .active{background:#b6f54c;color:#14200f}.tablewrap{overflow:auto;max-height:560px}table{border-collapse:collapse;width:100%;font-size:13px;white-space:nowrap}th{text-align:left;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.6px;position:sticky;top:0;background:#182137}td,th{padding:11px 9px;border-bottom:1px solid var(--line)}td strong{font-size:14px}.filters{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px;margin-bottom:12px}.metric{font-size:28px;font-weight:850}.roomcode{letter-spacing:4px;font:800 26px monospace;color:var(--accent)}.empty{padding:35px;text-align:center;color:var(--muted)}#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#263550;padding:12px 20px;border-radius:12px;box-shadow:0 8px 30px #0008;z-index:99;max-width:92vw;display:none}a{color:var(--accent)}.scorecard{border:1px solid var(--line);border-radius:12px;padding:14px}.selected{border-color:var(--accent)}.scoreline{font-size:23px;font-weight:800}.badge-team{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:9px;color:var(--team);background:#202d43;font-weight:900}.loading{opacity:.65}.notice{background:#24283a;border-left:3px solid var(--gold);padding:10px 13px;border-radius:6px;color:#d9deeb;font-size:13px}.xi-row{display:grid;grid-template-columns:30px 1fr auto;gap:8px;align-items:center;padding:6px;border-bottom:1px solid var(--line)}.xi-row button{padding:5px 8px}.statbar{height:7px;background:#2b3750;border-radius:10px;overflow:hidden}.statbar i{display:block;height:100%;background:var(--accent)}@media(max-width:900px){.teams{grid-template-columns:repeat(3,minmax(0,1fr))}.layout{grid-template-columns:1fr}.three{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){main{padding:14px 10px 60px}header{padding:12px 10px}.brand small{font-size:8px;letter-spacing:.6px}.panel{padding:13px;border-radius:13px}.hero{padding:21px}.two,.three{grid-template-columns:1fr}.teams{grid-template-columns:repeat(2,minmax(0,1fr))}.team{padding:9px}.player{grid-template-columns:69px 1fr}.rating{height:76px;font-size:30px}.filters{grid-template-columns:1fr 1fr}.filters input{grid-column:span 2}.timer{font-size:28px}.bigbid{position:sticky;bottom:10px;z-index:5;box-shadow:0 3px 18px #0009}.row{gap:7px}.brand{gap:7px}.pill{font-size:10px}h2{font-size:18px}}
+/* Hosted responsive layout: avoid page-wide overflow, preserve readable tables. */
+html{min-width:0;-webkit-text-size-adjust:100%;text-size-adjust:100%}body{min-width:0;min-height:100dvh}main{width:100%;padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right));padding-bottom:max(80px,env(safe-area-inset-bottom))}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.tablewrap{max-width:100%;overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch}.grid>*,.row>*,.player>*{min-width:0}.player h2,.team,.xi-row span{overflow-wrap:anywhere}.tabs{scrollbar-width:thin}.scorecard{text-align:left}#toast{bottom:max(20px,env(safe-area-inset-bottom));width:max-content}.tag{max-width:100%;white-space:normal}.bigbid{touch-action:manipulation}button{min-height:42px}button,input,select{-webkit-tap-highlight-color:transparent}
+@media(max-width:900px){#app.live-auction{display:flex;flex-direction:column}#app.live-auction>.topline{order:0}#app.live-auction>.tabs{order:1;margin:0 0 12px}#app.live-auction>.layout{order:2}#app.live-auction>.teams{order:3;margin-top:12px;display:grid;grid-template-columns:repeat(5,minmax(142px,1fr));overflow-x:auto;padding-bottom:6px}#app.live-auction>.layout>.panel:first-child{padding-bottom:16px}}
+@media(max-width:560px){main{padding:12px max(10px,env(safe-area-inset-right)) max(72px,env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left))}header{padding:8px 10px}.brand small{display:none}.mark{width:32px;height:32px;font-size:20px}.topline{margin-bottom:8px}.topline .row{gap:5px}.topline button,.tabs button{padding:7px 10px;min-height:44px}.topline .tag{font-size:10px;padding:4px 7px}.hero .three{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.hero .metric{font-size:23px}.hero small{font-size:11px}.player{gap:10px}.player h2{font-size:22px!important}.bidbox{padding:12px;margin:11px 0}.bidbox .row small{font-size:11px}.bigbid{position:sticky;bottom:max(8px,env(safe-area-inset-bottom));min-height:54px}.panel{overflow-wrap:anywhere}.filters select,input,select{font-size:16px}.team details,details{min-width:0}.tablewrap{max-height:65vh}.scoreline{font-size:19px}.timer{font-size:27px}.amount{font-size:35px}.xi-row{grid-template-columns:20px minmax(0,1fr) auto}.xi-row button{min-width:40px;min-height:44px}.row .pill{white-space:normal}.topline .row:last-child{margin-left:auto}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+@media(max-width:380px){.player{grid-template-columns:58px minmax(0,1fr)}.rating{height:64px}.hero{padding:16px}.brand b{font-size:12px}.amount{font-size:29px}}
+</style></head><body><header class="flex items-center justify-between gap-3"><div class="brand min-w-0"><span class="mark" aria-hidden="true">A</span><div><b>IPL ARENA</b><small>MEGA AUCTION · SEASON SIMULATOR</small></div></div><div id="connection" class="pill tabular-nums" role="status">● Offline</div></header><main id="app" class="w-full"><section class="panel"><h2>Connecting to game server…</h2></section></main><div id="toast" role="status" aria-live="polite"></div><noscript>JavaScript is required for multiplayer.</noscript><script>'use strict';
+const $=id=>document.getElementById(id), app=$('app');
+const teams={CSK:['Chennai Super Kings','#f9cf34'],MI:['Mumbai Indians','#438fff'],RCB:['Royal Challengers Bengaluru','#f04458'],KKR:['Kolkata Knight Riders','#b498ff'],GT:['Gujarat Titans','#68b4dc'],SRH:['Sunrisers Hyderabad','#ff8b39'],RR:['Rajasthan Royals','#ff72ba'],DC:['Delhi Capitals','#4e7bff'],PBKS:['Punjab Kings','#ff576b'],LSG:['Lucknow Super Giants','#4ad6ce']};
+let P={}, S=null, session=null, ws=null, tab='auction', offset=0, roomChoice='', taken={}, draft=null, detail=null, detailMode='over', detailIndex=0, toastTimer, lastPhase='', pending=false, filter={q:'',role:'',type:''};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=x=>x>=100?`₹${(x/100).toFixed(2).replace(/0+$/,'').replace(/\.$/,'')} Cr`:`₹${x} L`;
+const name=i=>esc(P[i]?.name||i), overs=b=>`${Math.floor(b/6)}.${b%6}`, role={BAT:'Batsman',WK:'Wicketkeeper',BOWL:'Bowler',AR:'All-rounder'};
+function toast(s){$('toast').textContent=s;$('toast').style.display='block';clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').style.display='none',3200)}
+const CONFIGURED_BACKEND = 'https://ipl-arena-backend.onrender.com'; // REPLACE with your public Render URL
+const local = ['localhost','127.0.0.1'].includes(location.hostname) && location.port==='8080';
+const rawBackend=String(local?location.origin:CONFIGURED_BACKEND.includes('YOUR-RENDER-SERVICE')?(localStorage.getItem('arena-backend')||''):CONFIGURED_BACKEND).trim();
+function deviceCredential(){let key=localStorage.getItem('arena-device-v3');if(!key){key=Array.from(crypto.getRandomValues(new Uint8Array(32)),v=>v.toString(16).padStart(2,'0')).join('');localStorage.setItem('arena-device-v3',key)}return key}
+const device=deviceCredential();
+function configureBackend(){let value=prompt('Enter your Render HTTPS backend URL (no path):',backend?.origin||'');if(!value)return;try{let u=new URL(value);if(u.protocol!=='https:'||u.username||u.password||u.pathname!=='/'||u.search||u.hash)throw Error();localStorage.setItem('arena-backend',u.origin);location.reload()}catch{toast('Enter an HTTPS origin, e.g. https://my-arena.onrender.com')}}
+let backend;
+try { backend=new URL(rawBackend); if(!['http:','https:'].includes(backend.protocol)||backend.username||backend.password||backend.pathname!=='/'||backend.search||backend.hash) throw Error(); if(location.protocol==='https:'&&backend.protocol!=='https:') throw Error(); } catch { backend=null; }
+const sessionPrefix='arena-v3:'+ (backend?.origin||'invalid')+':';
+async function api(path,opts={}){if(!backend)throw Error('Invalid backend URL. An HTTPS site requires an HTTPS backend.');let res=await fetch(new URL(path,backend),{...opts,cache:'no-store',credentials:'omit'});if(!res.ok)throw Error(await res.text());return res.json()}
+function inviteUrl(code){const url=new URL(location.href);url.search='';url.hash='';if(code)url.searchParams.set('room',code);return url.href}
+function loadSession(code){try{return JSON.parse(localStorage.getItem(sessionPrefix+code))}catch{return null}}
+function connect(data){session={code:data.code,token:data.token,team:data.team};localStorage.setItem(sessionPrefix+data.code,JSON.stringify(session));localStorage.setItem(sessionPrefix+'last',data.code);history.replaceState(null,'',inviteUrl(data.code));if(data.state)S=data.state;tab='auction';openSocket();render()}
+function openSocket(){if(!session)return;const me=session;const url=new URL('/ws/'+encodeURIComponent(me.code),backend);url.protocol=backend.protocol==='https:'?'wss:':'ws:';ws=new WebSocket(url);const socket=ws;socket.onopen=()=>{socket.send(JSON.stringify({token:me.token,device}));$('connection').textContent='● Connecting'};socket.onmessage=e=>{const d=JSON.parse(e.data);if(d.type==='state'){$('connection').textContent='● Live';$('connection').classList.add('positive');S=d.state;offset=S.serverTime*1000-Date.now();pending=false;if(S.phase!==lastPhase){if(['selection','tournament','finished'].includes(S.phase)){tab=S.phase==='selection'?'squad':'season';draft=null}lastPhase=S.phase}render()}else{pending=false;toast(d.message);render()}};socket.onclose=e=>{if(ws!==socket)return;$('connection').textContent='● Reconnecting';$('connection').classList.remove('positive');if($('bid'))$('bid').disabled=true;if(e.code===4001||e.code===4003||e.code===4004){toast('Session closed. Open the room again.');session=null;S=null;home();return}setTimeout(()=>{if(session===me&&ws===socket)openSocket()},1000)};socket.onerror=()=>socket.close()}
+function send(action,data={}){if(!ws||ws.readyState!==1){toast('Connection not ready');return false}ws.send(JSON.stringify({action,...data}));return true}
+function teamSelect(){return Object.entries(teams).map(([k,v])=>`<option value="${k}" ${taken[k]?'disabled':''}>${k} — ${esc(v[0])}${taken[k]?' (taken)':''}</option>`).join('')}
+function home(){app.className='';taken={};app.innerHTML=`<section class="hero panel relative isolate shadow-lg"><div class="eyebrow">The franchise management game</div><h1>Build your dream XI.<br>Own the auction.</h1><p class="muted">300 players • 10 franchises • ₹125 Cr virtual purse • 74 simulated matches</p><div class="grid three" style="margin-top:20px"><div><div class="metric">300</div><small>Player pool</small></div><div><div class="metric">3s</div><small>Live bid window</small></div><div><div class="metric">2–10</div><small>Multiplayer managers</small></div></div></section><div class="grid two" style="margin-top:16px"><section class="panel stack"><h2>Create an auction</h2><label>Choose franchise<select id="createTeam">${teamSelect()}</select></label><button class="primary" id="create">Create private room</button><button id="demo">Solo demo vs 9 bots</button><small>Demo allows one human and has a fast-finish option.</small></section><section class="panel stack"><h2>Join an auction</h2><label>Room ID<input id="roomInput" maxlength="12" value="${esc(roomChoice)}" placeholder="e.g. A1B2C3"></label><button id="lookup">Find room</button><label>Available franchise<select id="joinTeam">${teamSelect()}</select></label><button id="join" class="primary">Join room / reconnect</button><small>Return on the same browser to restore your franchise.</small></section></div>${CONFIGURED_BACKEND.includes('YOUR-RENDER-SERVICE')&&!local?'<button id="changeBackend" class="ghost mt-3">Change server URL</button>':''}<p class="muted" style="margin-top:16px">Unofficial fan simulation. Virtual currency only. Ratings and some player details are estimated.</p>`;
+if($('changeBackend'))$('changeBackend').onclick=configureBackend;
+for(const [id,demo] of [['create',false],['demo',true]])$(id).onclick=async()=>{try{connect(await api('/api/rooms',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({team:$('createTeam').value,demo,device})}))}catch(e){toast(e.message)}};
+$('lookup').onclick=async()=>{try{roomChoice=$('roomInput').value.trim().toUpperCase();const old=loadSession(roomChoice);if(old){connect(old);return}const d=await api('/api/rooms/'+roomChoice);taken=d.teams;$('joinTeam').innerHTML=teamSelect();toast(d.phase==='lobby'?'Room found':'Auction already started')}catch(e){toast(e.message)}};
+$('join').onclick=async()=>{try{const code=$('roomInput').value.trim().toUpperCase();const old=loadSession(code);if(old){connect(old);return}connect(await api('/api/rooms/'+code+'/join',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({team:$('joinTeam').value,device})}))}catch(e){toast(e.message)}}}
+function teamCard(k,t){return `<div class="team ${k===session.team?'me':''}" style="--team:${teams[k][1]}"><div class="row between"><b>${k}</b><small>${t.human?(t.connected?'● Human':'○ Offline'):'AI'}</small></div><div class="money">${money(t.purse)}</div><div class="progress"><span style="width:${t.squad.length/24*100}%"></span></div><small>${t.squad.length}/24 · IND ${t.indian} · OS ${t.overseas}</small><br><small>WK ${t.wk} · OVR ${t.rating||'—'} ${t.valid?'✓':''}</small></div>`}
+function render(){if(!session||!S){if(!session)home();return}const t=S.teams[session.team],host=S.host===session.team;app.className=S.phase==='auction'&&tab==='auction'?'live-auction':'';let html=`<div class="row between topline flex-wrap"><div class="row"><span class="tag">ROOM ${esc(S.code)}</span><span class="tag">${session.team} · ${S.demo?'DEMO':'MULTIPLAYER'}</span><span class="tag">${esc(S.ai_mode)}</span></div><div class="row"><button class="ghost" id="share">Invite</button><button class="ghost" id="exit">Leave view</button></div></div>`;
+if(S.phase==='lobby'){html+=`<section class="panel hero"><div class="eyebrow">Waiting lobby</div><h1>Your auction room</h1><div class="roomcode">${esc(S.code)}</div><p class="muted">Share this room code. Unselected teams become AI managers.</p><div class="row"><button class="primary" id="ready">${t.ready?'✓ Ready — undo':'Mark ready'}</button>${host?`<button id="start">Start auction</button>`:''}</div></section><div class="grid teams" style="margin-top:16px">${Object.entries(S.teams).map(([k,x])=>`<div class="team" style="--team:${teams[k][1]}"><b>${k}</b><div>${esc(teams[k][0])}</div><small>${x.human?(x.ready?'✓ Ready':'Waiting'):'AI if unclaimed'}</small></div>`).join('')}</div>`}
+else{html+=`<div class="grid teams">${Object.entries(S.teams).map(([k,x])=>teamCard(k,x)).join('')}</div><div class="tabs">${[['auction','Auction'],['players','Player pool'],['squad','Squads / XI'],['season','Tournament']].map(([id,l])=>`<button data-tab="${id}" class="${tab===id?'active':''}">${l}</button>`).join('')}</div>`;html+=tab==='auction'?auction(t,host):tab==='players'?pool():tab==='squad'?squads(t):season(host)}
+const active=document.activeElement?.id, sel=active==='search'?[document.activeElement.selectionStart,document.activeElement.selectionEnd]:null;app.innerHTML=html;for(const table of app.querySelectorAll('table')){if(!table.closest('.tablewrap')){const wrap=document.createElement('div');wrap.className='tablewrap';table.before(wrap);wrap.append(table)}}bind(host);if(tab==='players'){renderPool();if(sel&&$('search')){$('search').focus({preventScroll:true});$('search').setSelectionRange(...sel)}}if(tab==='squad'&&S.phase==='selection')bindDraft();if(tab==='season'&&detail)renderDetail();timer()}
+function auction(t,host){if(S.phase!=='auction')return `<section class="panel"><h2>${S.phase==='blocked'?'Auction blocked':'Auction complete'}</h2><p>${Object.keys(S.sold).length} players allocated · ${S.unsold.length} unsold</p>${S.phase!=='blocked'?'<button data-tab="squad" class="primary">View squads & select XI</button>':''}</section>`;let p=P[S.current],legal=(S.maxBids||{})[session.team]||0,can=ws?.readyState===1&&p&&S.highest!==session.team&&!S.paused&&S.nextBid<=legal&&!pending;let last=S.events.filter(x=>['sold','unsold','completion'].includes(x.kind)).at(-1);return `<div class="layout"><section class="panel"><div class="row between"><span class="eyebrow">${esc(S.setName)}</span><span class="pill">${S.cursor}/${S.total} · ${Object.keys(S.sold).length} sold</span></div><div class="progress"><span style="width:${S.cursor/Math.max(1,S.total)*100}%"></span></div>${p?`<div class="player"><div class="rating">${p.rating}<small>OVR</small></div><div><h2 style="font-size:27px;margin-bottom:4px">${esc(p.name)}</h2><div class="row"><span class="tag">${role[p.role]}</span><span class="tag">${esc(p.country)}</span><span class="tag">${p.capped?'Capped':'Uncapped'}</span></div></div></div><div class="grid two" style="margin-top:16px"><div><small>BASE PRICE</small><h3>${money(p.base)}</h3></div><div><small>LAST VERIFIED SALE</small><h3>${p.history.length?money(p.history.at(-1).price)+' · '+p.history.at(-1).year:'Not recorded'}</h3></div></div>${p.stats['2026']?`<small>2026: ${p.stats['2026'].runs??'—'} runs · SR ${p.stats['2026'].strike_rate??'—'} · ${p.stats['2026'].wickets??'—'} wickets</small>`:'<small>Historical stats not recorded for this player.</small>'}<div class="bidbox"><div class="row between"><div><small>${S.highest?'CURRENT BID':'OPENING PRICE'}</small><div class="amount">${money(S.highest?S.bid:p.base)}</div><div class="muted">${S.highest?'Leading: '+S.highest:'Awaiting opening bid'}</div></div><div class="timer tabular-nums" id="timer">3.0</div></div><div class="progress"><span id="timerbar" style="width:100%;background:var(--gold)"></span></div><div class="row between"><small>Maximum legal bid: ${money(legal)}</small><small>Your purse: ${money(t.purse)}</small></div></div><button id="bid" class="primary bigbid" ${can?'':'disabled'}>${S.highest===session.team?'You lead the auction':S.paused?'Paused':pending?'Submitting…':S.nextBid>legal?'Bid blocked by squad / purse limit':'BID '+money(S.nextBid)}</button>`:`<div class="empty"><h2>${esc(last?.text||'Next player')}</h2><p>Preparing the next lot…</p></div>`}<div class="row" style="margin-top:14px">${host?`<button id="pause">${S.paused?'Resume':'Pause'}</button>${S.demo?'<button id="fast">Demo: finish auction</button>':''}`:''}</div></section><aside class="stack"><section class="panel"><h2>Live activity</h2><div class="scroll"><ul class="log">${S.events.slice(-30).reverse().map(e=>`<li class="${esc(e.kind)}">${esc(e.text)}</li>`).join('')}</ul></div></section><section class="panel"><h2>Coming up</h2>${S.upcoming.map(i=>`<div class="row between" style="padding:6px 0"><span>${name(i)}</span><span class="tag">${P[i].rating} · ${P[i].role}</span></div>`).join('')}</section></aside></div>`}
+function pool(){return `<section class="panel"><h2>Player database · 300</h2><div class="filters"><input id="search" placeholder="Search players" value="${esc(filter.q)}"><select id="rolefilter"><option value="">All roles</option>${Object.keys(role).map(k=>`<option ${filter.role===k?'selected':''} value="${k}">${role[k]}</option>`).join('')}</select><select id="typefilter"><option value="">All categories</option>${['IC','IU','OC','OU'].map(k=>`<option ${filter.type===k?'selected':''}>${k}</option>`).join('')}</select></div><div id="poolrows" class="tablewrap overflow-x-auto"></div></section>`}
+function renderPool(){let rows=Object.values(P).filter(p=>p.name.toLowerCase().includes(filter.q.toLowerCase())&&(!filter.role||p.role===filter.role)&&(!filter.type||p.type===filter.type)).sort((a,b)=>b.rating-a.rating);$('poolrows').innerHTML=`<table><thead><tr><th>Player</th><th>Role</th><th>OVR</th><th>Type</th><th>Base</th><th>Sale / status</th></tr></thead><tbody>${rows.map(p=>{let s=S.sold[p.id],u=S.unsold.includes(p.id);return `<tr><td><strong>${esc(p.name)}</strong></td><td>${p.role}</td><td>${p.rating}</td><td>${p.type}</td><td>${money(p.base)}</td><td>${s?s.team+' · '+money(s.price):u?`Unsold ${S.phase==='auction'?`<button data-nom="${p.id}">Nominate</button>`:''}`:'Available'}</td></tr>`}).join('')}</tbody></table>`;document.querySelectorAll('[data-nom]').forEach(b=>b.onclick=()=>send('nominate',{player:+b.dataset.nom}))}
+function squads(t){let own='';if(S.phase==='selection'){if(!draft)draft={xi:[...t.xi],captain:t.captain,keeper:t.keeper,impact:t.impact};own=`<section class="panel"><h2>${session.team} · Select your XI</h2><p class="muted">Select eleven players. Max 4 overseas, min 1 WK and 5 bowling options. Reorder using arrows.</p><div class="grid two"><div><h3>Squad</h3>${t.squad.map(i=>`<label style="display:flex;align-items:center;gap:7px;padding:5px"><input type="checkbox" data-select="${i}" ${draft.xi.includes(i)?'checked':''}>${name(i)} · ${P[i].role} · ${P[i].rating}${P[i].overseas?' · OS':''}</label>`).join('')}</div><div><h3>Batting order (${draft.xi.length}/11)</h3>${draft.xi.map((i,j)=>`<div class="xi-row"><small>${j+1}</small><span>${name(i)}</span><div><button data-up="${j}" ${j===0?'disabled':''}>↑</button> <button data-down="${j}" ${j===draft.xi.length-1?'disabled':''}>↓</button></div></div>`).join('')}<label>Captain<select id="captain">${draft.xi.map(i=>`<option value="${i}" ${draft.captain===i?'selected':''}>${name(i)}</option>`).join('')}</select></label><label>Keeper<select id="keeper">${draft.xi.filter(i=>P[i].role==='WK').map(i=>`<option value="${i}" ${draft.keeper===i?'selected':''}>${name(i)}</option>`).join('')}</select></label><label>Impact nominee (not automatically substituted)<select id="impact"><option value="">None</option>${t.squad.filter(i=>!draft.xi.includes(i)).map(i=>`<option value="${i}" ${draft.impact===i?'selected':''}>${name(i)}</option>`).join('')}</select></label><div class="row" style="margin-top:12px"><button class="primary" id="saveXI">Save XI</button><button id="autoXI">Auto-select</button></div></div></div></section>`}let rankings=Object.entries(S.teams).sort((a,b)=>b[1].xiRating-a[1].xiRating);return own+`<section class="panel" style="margin-top:14px"><h2>Franchise strength</h2><div class="grid two">${rankings.map(([k,x])=>`<details class="team" style="--team:${teams[k][1]}" ${k===session.team?'open':''}><summary><b>${k}</b> · XI ${x.xiRating||'—'} · Squad ${x.rating||'—'} · ${money(x.purse)} left</summary><div class="statbar" style="margin:8px 0"><i style="width:${x.xiRating}%"></i></div><small>${x.valid?'✓ Valid squad':'Squad incomplete'} · ${x.bowling} bowling options</small><table><tbody>${x.squad.map(i=>`<tr><td>${name(i)}${x.xi.includes(i)?' ★':''}</td><td>${P[i].role}</td><td>${P[i].rating}</td><td>${money(S.sold[i].price)}</td></tr>`).join('')}</tbody></table></details>`).join('')}</div></section>`}
+function bindDraft(){document.querySelectorAll('[data-select]').forEach(el=>el.onchange=()=>{let i=+el.dataset.select;if(el.checked&&draft.xi.length>=11){el.checked=false;toast('Remove a player first');return}draft.xi=el.checked?[...draft.xi,i]:draft.xi.filter(x=>x!==i);render()});for(let dir of ['up','down'])document.querySelectorAll('[data-'+dir+']').forEach(el=>el.onclick=()=>{let i=+el.dataset[dir],j=i+(dir==='up'?-1:1);[draft.xi[i],draft.xi[j]]=[draft.xi[j],draft.xi[i]];render()});for(let k of ['captain','keeper','impact'])if($(k))$(k).onchange=()=>draft[k]=+$(k).value||null;$('saveXI').onclick=()=>{draft.captain=+$('captain').value;draft.keeper=+$('keeper').value;draft.impact=+$('impact').value||null;send('xi',draft)};$('autoXI').onclick=()=>{draft=null;send('auto_xi')}}
+function season(host){if(!['selection','tournament','finished'].includes(S.phase))return '<section class="panel empty">Complete the auction before starting the season.</section>';let l=S.leaders||{batting:[],bowling:[]};return `<section class="panel"><div class="row between"><div><div class="eyebrow">Season 01 · ${S.matches.length}/74 matches</div><h2>${S.champion?'🏆 '+S.champion+' — IPL Champion':'League & playoffs'}</h2></div>${host&&S.phase!=='finished'?'<div class="row"><button data-sim="next" class="primary">Next match</button><button data-sim="league">Sim league</button><button data-sim="all">Sim all</button></div>':''}</div><div class="tablewrap overflow-x-auto"><table><thead><tr><th>#</th><th>Team</th><th>P</th><th>W</th><th>L</th><th>Pts</th><th>NRR</th></tr></thead><tbody>${S.standings.map((x,i)=>`<tr><td>${i+1}</td><td style="color:${teams[x.team][1]}"><strong>${x.team}</strong></td><td>${x.played}</td><td>${x.wins}</td><td>${x.losses}</td><td>${x.points}</td><td>${x.nrr.toFixed(3)}</td></tr>`).join('')}</tbody></table></div></section><div class="grid two" style="margin-top:14px"><section class="panel"><h2>Orange Cap</h2><table><thead><tr><th>Player</th><th>Runs</th><th>SR</th><th>HS</th></tr></thead><tbody>${l.batting.slice(0,10).map(x=>`<tr><td>${name(x.id)}</td><td>${x.runs}</td><td>${x.sr}</td><td>${x.hs}</td></tr>`).join('')}</tbody></table></section><section class="panel"><h2>Purple Cap</h2><table><thead><tr><th>Player</th><th>W</th><th>Econ</th><th>Best</th></tr></thead><tbody>${l.bowling.slice(0,10).map(x=>`<tr><td>${name(x.id)}</td><td>${x.wickets}</td><td>${x.economy}</td><td>${x.best.join('/')}</td></tr>`).join('')}</tbody></table></section></div><section class="panel" style="margin-top:14px"><h2>Match centre</h2><div id="matchdetail"></div><div class="grid three">${S.matches.slice().reverse().map(m=>`<button class="scorecard" data-match="${m.id}"><small>${m.stage} · Match ${m.id+1}</small><div class="scoreline">${m.teams[0]} ${m.scores[0].runs}/${m.scores[0].wickets}</div><div class="scoreline">${m.teams[1]} ${m.scores[1].runs}/${m.scores[1].wickets}</div><small>${m.winner} won${m.superover?' (Super Over)':''}</small></button>`).join('')}</div></section>`}
+function renderDetail(){const root=$('matchdetail');if(!root||!detail)return;let ev=detail.innings.flatMap((x,j)=>x.events.map(e=>({...e,team:detail.teams[j]})));let shown=detailMode==='ball'?ev.slice(0,detailIndex):detailMode==='over'?ev.filter((e,i)=>i<detailIndex&&e.legal&&e.ball.endsWith('.6')):ev;root.innerHTML=`<div class="scorecard stack" style="margin-bottom:16px"><div class="row between"><h3>${detail.teams.join(' vs ')} · ${detail.stage}</h3><button id="closeDetail">Close</button></div><div class="row"><button id="ballMode">Ball-by-ball replay</button><button id="overMode">Over-by-over replay</button><button id="instantMode">Full scorecard</button><button id="nextReplay">Next</button></div>${detailMode==='instant'?detail.innings.map((x,j)=>`<h3>${detail.teams[j]} ${x.runs}/${x.wickets} (${overs(x.balls)}) · extras ${x.extras}</h3><div class="tablewrap overflow-x-auto"><table><thead><tr><th>Batter</th><th>R</th><th>B</th><th>4s</th><th>6s</th></tr></thead><tbody>${Object.entries(x.bat).map(([i,b])=>`<tr><td>${name(i)}${b.out?'':' *'}</td><td>${b.runs}</td><td>${b.balls}</td><td>${b.fours}</td><td>${b.sixes}</td></tr>`).join('')}</tbody></table><table><thead><tr><th>Bowler</th><th>O</th><th>R</th><th>W</th></tr></thead><tbody>${Object.entries(x.bowl).map(([i,b])=>`<tr><td>${name(i)}</td><td>${overs(b.balls)}</td><td>${b.runs}</td><td>${b.wickets}</td></tr>`).join('')}</tbody></table></div>`).join(''):`<div class="scroll">${shown.slice(-35).reverse().map(e=>`<div class="row between"><small>${e.team} ${e.ball} · ${name(e.batter)}</small><b>${e.outcome} · ${e.runs}/${e.wickets}</b></div>`).join('')||'<small>Press Next to replay.</small>'}</div>`}</div>`;$('closeDetail').onclick=()=>{detail=null;root.innerHTML=''};for(let m of ['ball','over','instant'])$(m+'Mode').onclick=()=>{detailMode=m;detailIndex=0;renderDetail()};$('nextReplay').onclick=()=>{if(detailMode==='ball')detailIndex++;else{let idx=ev.findIndex((e,i)=>i>=detailIndex&&e.legal&&e.ball.endsWith('.6'));detailIndex=idx<0?ev.length:idx+1}renderDetail()}}
+function bind(host){$('share').onclick=async()=>{try{await navigator.clipboard.writeText(inviteUrl(S.code));toast('Invite link copied')}catch{toast('Room code: '+S.code)}};$('exit').onclick=()=>{const old=ws;ws=null;session=null;S=null;draft=null;detail=null;old?.close();history.replaceState(null,'',inviteUrl(''));$('connection').textContent='● Offline';home()};document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;render()});for(let a of ['ready','start','pause'])if($(a))$(a).onclick=()=>send(a);if($('fast'))$('fast').onclick=()=>{if(confirm('Finish this demo using remaining players at base prices?'))send('demo_finish')};if($('bid'))$('bid').onclick=()=>{if(send('bid',{amount:S.nextBid,player:S.current,version:S.version})){pending=true;$('bid').disabled=true}};if($('search')){$('search').oninput=e=>{filter.q=e.target.value;renderPool()};$('rolefilter').onchange=e=>{filter.role=e.target.value;renderPool()};$('typefilter').onchange=e=>{filter.type=e.target.value;renderPool()}}document.querySelectorAll('[data-sim]').forEach(b=>b.onclick=()=>{if(S.phase==='selection'&&!confirm('Start tournament with currently saved XIs?'))return;send('sim',{mode:b.dataset.sim});toast('Simulation requested')});document.querySelectorAll('[data-match]').forEach(b=>b.onclick=async()=>{try{detail=await api(`/api/rooms/${S.code}/matches/${b.dataset.match}`,{headers:{Authorization:'Bearer '+session.token,'X-Arena-Device':device}});detailMode='instant';renderDetail();$('matchdetail').scrollIntoView({behavior:'smooth'})}catch(e){toast(e.message)}})}
+function timer(){if(!$('timer')||!S)return;let left=S.paused?S.remain:Math.max(0,(S.deadline*1000-Date.now()-offset)/1000);$('timer').textContent=left.toFixed(1)+'s';$('timerbar').style.width=Math.min(100,left/3*100)+'%';if((left<=0||ws?.readyState!==1)&&$('bid'))$('bid').disabled=true}
+setInterval(timer,50);(async()=>{try{P=Object.fromEntries((await api('/api/players')).map(p=>[p.id,p]));roomChoice=(new URLSearchParams(location.search).get('room')||'').toUpperCase();let old=roomChoice?loadSession(roomChoice):null;if(old)connect(old);else home()}catch(e){app.innerHTML=`<section class="panel stack"><h2>Game server unavailable</h2><p class="muted">${esc(e.message)}. Start your backend or check the hosting configuration. A free server may need time to wake up.</p><small>Server: ${esc(backend?.origin||'Invalid address')}</small><button class="primary" id="retry">Retry connection</button>${CONFIGURED_BACKEND.includes('YOUR-RENDER-SERVICE')?'<button id="setupBackend">Set Render backend URL</button>':''}</section>`;$('retry').onclick=()=>location.reload();if($('setupBackend'))$('setupBackend').onclick=configureBackend}})();
+</script></body></html>
